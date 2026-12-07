@@ -16,3 +16,5 @@ COPY --from=builder /app/publish .
 USER app
 EXPOSE 3006
 ENTRYPOINT ["dotnet", "orders.dll"]
+
+MAINTAINER test-error
