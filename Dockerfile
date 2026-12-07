@@ -1,4 +1,4 @@
-# Stage 1: Restore and publish .NET 8 application
+﻿# Stage 1: Restore and publish .NET 8 application
 FROM mcr.microsoft.com/dotnet/sdk:8.0-alpine AS builder
 WORKDIR /src
 COPY orders.csproj ./
@@ -17,4 +17,3 @@ USER app
 EXPOSE 3006
 ENTRYPOINT ["dotnet", "orders.dll"]
 
-MAINTAINER test-error
